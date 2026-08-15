@@ -4,10 +4,10 @@ import { motion } from 'framer-motion';
 
 const posts = [
   "/images/butter_croissant.jpg",
-  "/images/red_velvet_cake.jpg",
+  "https://loremflickr.com/800/800/coffee,shop/all",
   "/images/instagram_post_bakery.jpg",
-  "/images/island_iced_latte.jpg",
-  "/images/sourdough_loaf.jpg",
+  "https://loremflickr.com/800/800/latte,art/all",
+  "https://loremflickr.com/800/800/dessert,plate/all",
   "/images/mushroom_quiche.jpg"
 ];
 

@@ -3,12 +3,12 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { X } from 'lucide-react';
 
 const images = [
-  { id: 1, src: "/images/instagram_post_bakery.jpg", span: "md:col-span-2 md:row-span-2", alt: "Cupcakes" },
+  { id: 1, src: "https://loremflickr.com/800/800/cupcakes/all", span: "md:col-span-2 md:row-span-2", alt: "Cupcakes" },
   { id: 2, src: "/images/butter_croissant.jpg", span: "md:col-span-1 md:row-span-1", alt: "Croissant" },
-  { id: 3, src: "/images/sourdough_loaf.jpg", span: "md:col-span-1 md:row-span-2", alt: "Cookies" },
+  { id: 3, src: "https://loremflickr.com/800/800/macarons/all", span: "md:col-span-1 md:row-span-2", alt: "Cookies" },
   { id: 4, src: "/images/bakery_bread.jpg", span: "md:col-span-1 md:row-span-1", alt: "Bread" },
-  { id: 5, src: "/images/island_iced_latte.jpg", span: "md:col-span-2 md:row-span-1", alt: "Pastry" },
-  { id: 6, src: "/images/red_velvet_cake.jpg", span: "md:col-span-1 md:row-span-1", alt: "Cake" },
+  { id: 5, src: "https://loremflickr.com/800/800/pastry/all", span: "md:col-span-2 md:row-span-1", alt: "Pastry" },
+  { id: 6, src: "https://loremflickr.com/800/800/layer,cake/all", span: "md:col-span-1 md:row-span-1", alt: "Cake" },
 ];
 
 export default function Gallery() {

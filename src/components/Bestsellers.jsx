@@ -3,12 +3,12 @@ import { motion } from 'framer-motion';
 import { ArrowRight } from 'lucide-react';
 
 const products = [
-  { id: 1, name: "Chocolate Truffle Cake", price: "$45", img: "/images/red_velvet_cake.jpg" },
+  { id: 1, name: "Chocolate Truffle Cake", price: "$45", img: "https://loremflickr.com/800/800/chocolate,truffle,cake/all" },
   { id: 2, name: "Red Velvet Cake", price: "$50", img: "/images/red_velvet_cake.jpg" },
   { id: 3, name: "Butter Croissant", price: "$4", img: "/images/butter_croissant.jpg" },
-  { id: 4, name: "Chicken Puff", price: "$5", img: "/images/bakery_bread.jpg" },
-  { id: 5, name: "Chocolate Brownie", price: "$6", img: "/images/sourdough_loaf.jpg" },
-  { id: 6, name: "Fresh Cream Pastry", price: "$8", img: "/images/island_iced_latte.jpg" }
+  { id: 4, name: "Chicken Puff", price: "$5", img: "https://loremflickr.com/800/800/chicken,puff,pastry/all" },
+  { id: 5, name: "Chocolate Brownie", price: "$6", img: "https://loremflickr.com/800/800/chocolate,brownie/all" },
+  { id: 6, name: "Fresh Cream Pastry", price: "$8", img: "https://loremflickr.com/800/800/cream,pastry/all" }
 ];
 
 export default function Bestsellers() {

@@ -90,7 +90,7 @@ export default function HeroEditorial() {
           >
             <div className="w-full h-full blob-mask overflow-hidden shadow-2xl relative">
               <img 
-                src="/images/instagram_post_bakery.jpg" 
+                src="https://loremflickr.com/800/800/artisan,pastry/all" 
                 alt="Artisan Pastry" 
                 className="w-full h-full object-cover scale-110 hover:scale-100 transition-transform duration-700"
               />
@@ -103,7 +103,7 @@ export default function HeroEditorial() {
               transition={{ duration: 5, repeat: Infinity, ease: "easeInOut" }}
               className="absolute -top-10 -left-10 w-24 h-24 bg-white rounded-full shadow-xl p-2 flex items-center justify-center rotate-12"
             >
-              <img src="/images/island_iced_latte.jpg" alt="Cookie" className="w-full h-full object-cover rounded-full" />
+              <img src="https://loremflickr.com/800/800/chocolate,chip,cookie/all" alt="Cookie" className="w-full h-full object-cover rounded-full" />
             </motion.div>
 
             <motion.div 
