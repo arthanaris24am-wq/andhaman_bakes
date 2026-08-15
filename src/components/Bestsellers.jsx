@@ -6,7 +6,7 @@ const products = [
   { id: 1, name: "Chocolate Truffle Cake", price: "$45", img: "/images/chocolate_truffle_cake.jpg" },
   { id: 2, name: "Red Velvet Cake", price: "$50", img: "/images/red_velvet_cake.jpg" },
   { id: 3, name: "Butter Croissant", price: "$4", img: "/images/butter_croissant.jpg" },
-  { id: 4, name: "Chicken Puff", price: "$5", img: "/images/almond_croissant.jpg" },
+  { id: 4, name: "Chicken Puff", price: "$5", img: "/images/chicken_puff.jpg" },
   { id: 5, name: "Chocolate Brownie", price: "$6", img: "/images/chocolate_brownie.jpg" },
   { id: 6, name: "Fresh Cream Pastry", price: "$8", img: "/images/fresh_cream_pastry.jpg" }
 ];
