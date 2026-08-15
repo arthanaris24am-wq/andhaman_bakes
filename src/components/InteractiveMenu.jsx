@@ -4,11 +4,11 @@ import { motion, AnimatePresence } from 'framer-motion';
 const categories = ["ALL", "CAKES", "PASTRIES", "SAVOURIES", "BREADS", "COOKIES", "DRINKS"];
 
 const allProducts = [
-  { id: 1, name: "Mango Tropical Cake", category: "CAKES", desc: "Fresh mango layers with light cream.", price: "$55", img: "https://loremflickr.com/800/800/mango,cake/all" },
-  { id: 2, name: "Almond Croissant", category: "PASTRIES", desc: "Flaky, buttery and loaded with almonds.", price: "$6", img: "/images/butter_croissant.jpg" },
-  { id: 3, name: "Mushroom Quiche", category: "SAVOURIES", desc: "Warm savory tart with wild mushrooms.", price: "$12", img: "https://loremflickr.com/800/800/mushroom,quiche/all" },
+  { id: 1, name: "Mango Tropical Cake", category: "CAKES", desc: "Fresh mango layers with light cream.", price: "$55", img: "https://images.unsplash.com/photo-1565958011703-44f9829ba187?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" },
+  { id: 2, name: "Almond Croissant", category: "PASTRIES", desc: "Flaky, buttery and loaded with almonds.", price: "$6", img: "https://images.unsplash.com/photo-1509440159596-0249088772ff?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" },
+  { id: 3, name: "Mushroom Quiche", category: "SAVOURIES", desc: "Warm savory tart with wild mushrooms.", price: "$12", img: "/images/mushroom_quiche.jpg" },
   { id: 4, name: "Sourdough Loaf", category: "BREADS", desc: "Naturally leavened artisan bread.", price: "$8", img: "/images/sourdough_loaf.jpg" },
-  { id: 5, name: "Sea Salt Choco Chip", category: "COOKIES", desc: "Gooey center with a salty finish.", price: "$4", img: "https://loremflickr.com/800/800/chocolate,cookie/all" },
+  { id: 5, name: "Sea Salt Choco Chip", category: "COOKIES", desc: "Gooey center with a salty finish.", price: "$4", img: "https://images.unsplash.com/photo-1499636136210-6f4ee915583e?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" },
   { id: 6, name: "Island Iced Latte", category: "DRINKS", desc: "Cold brew with coconut milk.", price: "$6", img: "/images/island_iced_latte.jpg" },
 ];
 

@@ -21,14 +21,14 @@ export default function OurStory() {
         <div className="w-full lg:w-1/2 relative min-h-[500px]">
           <motion.div style={{ y: y1 }} className="absolute top-0 left-0 w-2/3 aspect-[4/5] rounded-3xl overflow-hidden shadow-2xl z-20">
             <img 
-              src="https://loremflickr.com/800/800/baker,baking/all" 
+              src="/images/bakery_bread.jpg" 
               alt="Baker at work" 
               className="w-full h-full object-cover"
             />
           </motion.div>
           <motion.div style={{ y: y2 }} className="absolute bottom-10 right-0 w-2/3 aspect-square rounded-full overflow-hidden shadow-xl z-10 border-8 border-warm-white">
             <img 
-              src="https://loremflickr.com/800/800/fresh,pastries/all" 
+              src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
               alt="Fresh pastries" 
               className="w-full h-full object-cover"
             />

@@ -3,12 +3,12 @@ import { motion } from 'framer-motion';
 import { ArrowRight } from 'lucide-react';
 
 const products = [
-  { id: 1, name: "Chocolate Truffle Cake", price: "$45", img: "https://loremflickr.com/800/800/chocolate,truffle,cake/all" },
+  { id: 1, name: "Chocolate Truffle Cake", price: "$45", img: "https://images.unsplash.com/photo-1578985545062-69928b1d9587?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" },
   { id: 2, name: "Red Velvet Cake", price: "$50", img: "/images/red_velvet_cake.jpg" },
   { id: 3, name: "Butter Croissant", price: "$4", img: "/images/butter_croissant.jpg" },
-  { id: 4, name: "Chicken Puff", price: "$5", img: "https://loremflickr.com/800/800/chicken,puff,pastry/all" },
-  { id: 5, name: "Chocolate Brownie", price: "$6", img: "https://loremflickr.com/800/800/chocolate,brownie/all" },
-  { id: 6, name: "Fresh Cream Pastry", price: "$8", img: "https://loremflickr.com/800/800/cream,pastry/all" }
+  { id: 4, name: "Chicken Puff", price: "$5", img: "https://images.unsplash.com/photo-1626079201997-6a4a287a32bd?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" },
+  { id: 5, name: "Chocolate Brownie", price: "$6", img: "https://images.unsplash.com/photo-1606313564200-e75d5e30476c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" },
+  { id: 6, name: "Fresh Cream Pastry", price: "$8", img: "https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" }
 ];
 
 export default function Bestsellers() {
