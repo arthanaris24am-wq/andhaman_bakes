@@ -3,12 +3,12 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { X } from 'lucide-react';
 
 const images = [
-  { id: 1, src: "https://images.unsplash.com/photo-1578985545062-69928b1d9587?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80", span: "md:col-span-2 md:row-span-2", alt: "Cupcakes" },
+  { id: 1, src: "/images/chocolate_truffle_cake.jpg", span: "md:col-span-2 md:row-span-2", alt: "Cupcakes" },
   { id: 2, src: "/images/butter_croissant.jpg", span: "md:col-span-1 md:row-span-1", alt: "Croissant" },
-  { id: 3, src: "https://images.unsplash.com/photo-1499636136210-6f4ee915583e?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80", span: "md:col-span-1 md:row-span-2", alt: "Cookies" },
-  { id: 4, src: "/images/bakery_bread.jpg", span: "md:col-span-1 md:row-span-1", alt: "Bread" },
-  { id: 5, src: "https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80", span: "md:col-span-2 md:row-span-1", alt: "Pastry" },
-  { id: 6, src: "https://images.unsplash.com/photo-1621303837174-89787a7d4729?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80", span: "md:col-span-1 md:row-span-1", alt: "Cake" },
+  { id: 3, src: "/images/choco_chip_cookie.jpg", span: "md:col-span-1 md:row-span-2", alt: "Cookies" },
+  { id: 4, src: "/images/almond_croissant.jpg", span: "md:col-span-1 md:row-span-1", alt: "Bread" },
+  { id: 5, src: "/images/fresh_cream_pastry.jpg", span: "md:col-span-2 md:row-span-1", alt: "Pastry" },
+  { id: 6, src: "/images/red_velvet_cake.jpg", span: "md:col-span-1 md:row-span-1", alt: "Cake" },
 ];
 
 export default function Gallery() {
